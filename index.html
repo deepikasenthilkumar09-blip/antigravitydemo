@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamilaga Vettri Kazhagam | TVK</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar hidden-onload">
+        <div class="logo">
+            <span class="logo-text">TVK</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Vision</a></li>
+            <li><a href="#symbol">Symbols</a></li>
+            <li><a href="#join" class="btn-join">Join Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-up">Tamilaga Vettri Kazhagam</h1>
+            <p class="subtitle fade-up delay-1">Progress • Equality • Justice</p>
+            <div class="slogan-box fade-up delay-2">
+                <h2>"Whisle podu DMK ku mukadu podu"</h2>
+            </div>
+            <a href="#join" class="btn-primary fade-up delay-3">Stand With Us</a>
+        </div>
+        <!-- Facebook Post Image embedded in Right Corner -->
+        <div class="hero-image-container fade-in delay-2">
+            <img src="thalapathy_image.jpg" alt="Thalapathy Vijay" class="hero-leader-img">
+        </div>
+        <div class="stripe-bottom"></div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-anim">
+        <div class="container">
+            <h2 class="section-title">A New Dawn For Tamil Nadu</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Tamilaga Vettri Kazhagam (TVK) is born out of the necessity to bring profound changes to the
+                        political landscape of Tamil Nadu. Led by Thalapathy Vijay, our movement is dedicated to
+                        absolute social justice, equal opportunities, and unwavering integrity.</p>
+                    <p>We are here to create a society where every voice is heard, and the power rests truly with the
+                        people. Join the revolution that fights for your rights and future.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card glass">
+                        <h3>Vision</h3>
+                        <p>Empowering the grassroots and developing a self-sufficient state.</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <h3>Mission</h3>
+                        <p>Eradicating corruption and ensuring transparent governance for all.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Symbol Section -->
+    <section id="symbol" class="symbol-section scroll-anim">
+        <div class="container">
+            <h2 class="section-title text-white">Our Identity</h2>
+            <div class="symbol-grid">
+                <div class="symbol-card">
+                    <div class="icon">🌺</div>
+                    <h3>The Vaagai Flower</h3>
+                    <p>Historically worn by triumphant warriors in ancient Tamil Sangam literature. It is our ultimate
+                        symbol of victory, endurance, and historical Tamil pride.</p>
+                </div>
+                <div class="symbol-card">
+                    <div class="icon">🐘</div>
+                    <h3>The Dual Elephants</h3>
+                    <p>Flanking our triumphant flower, they represent monumental strength, unshakeable dignity, and the
+                        supreme power of the people behind us.</p>
+                </div>
+                <div class="symbol-card">
+                    <div class="icon">🚩</div>
+                    <h3>Maroon & Yellow</h3>
+                    <p>Maroon embodies the sacrifices and the intense passion of our movement, while Yellow shines as
+                        the beacon of hope and a prosperous future.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voting Booth Game Section -->
+    <section id="vote" class="voting-section scroll-anim">
+        <div class="container">
+            <h2 class="section-title">Cast Your Virtual Vote</h2>
+            <p class="voting-intro" id="voting-text">It's time to make your choice for the future of Tamil Nadu.</p>
+
+            <div class="voting-arena" id="voting-arena">
+                <button id="btn-tvk" class="vote-btn btn-tvk">
+                    <span class="vote-icon">🐘</span>
+                    Vote for TVK
+                </button>
+                <button id="btn-other" class="vote-btn btn-other">
+                    Vote for Others
+                </button>
+            </div>
+
+            <div id="vote-success" class="vote-success-message hidden">
+                <img src="thalapathy_image.jpg" alt="Thalapathy Thanks You" class="thanks-img">
+                <div class="success-text">
+                    <h3>🎉 Nandri! Vote Registered Successfully! 🎉</h3>
+                    <p>Thalapathy thanks you! Whisle podu!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2>TVK</h2>
+            <p>Tamilaga Vettri Kazhagam - Towards a Better Tamil Nadu</p>
+            <p class="copyright">&copy; 2024 TVK Party. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
